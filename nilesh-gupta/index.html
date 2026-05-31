@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nilesh Gupta — Capital Markets Professional</title>
+  <meta name="description" content="Independent Financial Markets Professional. Quant Research. Trading Tools. Strategy Automation." />
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <style>
+    /* HOME-SPECIFIC STYLES */
+    .hero {
+      padding: 80px 40px 70px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1600&q=70');
+      background-size: cover; background-position: center;
+      filter: brightness(0.12) saturate(0.6);
+    }
+    .hero-content { position: relative; z-index: 1; max-width: 760px; }
+    .hero-eyebrow { font-size: 11px; color: var(--green); letter-spacing: 0.22em; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+    .hero-eyebrow::before { content: ''; display: block; width: 32px; height: 1px; background: var(--green); }
+    .hero-h1 { font-size: 58px; font-weight: 700; line-height: 1.1; margin-bottom: 16px; }
+    .hero-h1 span { color: var(--green); }
+    .hero-sub { font-size: 15px; color: var(--text-dim); max-width: 520px; line-height: 1.8; margin-bottom: 32px; }
+    .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 48px; }
+    .hero-stats { display: flex; gap: 44px; flex-wrap: wrap; }
+    .hs-num { font-size: 32px; font-weight: 700; color: var(--green); line-height: 1; }
+    .hs-label { font-size: 10px; color: var(--text-faint); letter-spacing: 0.1em; margin-top: 4px; }
+
+    .cert-strip { display: flex; gap: 12px; flex-wrap: wrap; }
+    .cert-pill { border: 1px solid var(--green-bdr); color: var(--green); font-size: 10px; letter-spacing: 0.1em; padding: 5px 14px; border-radius: 20px; background: var(--green-dim); }
+
+    /* WHAT I DO cards - image top */
+    .what-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: border-color 0.25s; }
+    .what-card:hover { border-color: var(--green-bdr); }
+    .what-card img { width: 100%; height: 160px; object-fit: cover; filter: brightness(0.55) saturate(0.7); display: block; }
+    .what-card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+    .what-card-body .card-link { margin-top: auto; }
+
+    /* ABOUT strip */
+    .about-2col { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 40px; align-items: start; }
+    .about-para { font-size: 13px; color: var(--text-dim); line-height: 1.9; margin-bottom: 14px; }
+    .about-para strong { color: var(--text); }
+    .about-para .hl { color: var(--green); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="site-nav">
+    <a href="/" class="nav-logo">NILESH<span> GUPTA</span></a>
+    <ul class="nav-links">
+      <li><a href="/" class="active">HOME</a></li>
+      <li><a href="/research/">RESEARCH</a></li>
+      <li><a href="/tools/">TOOLS</a></li>
+      <li><a href="/strategy/">STRATEGY</a></li>
+      <li><a href="/developer/">DEVELOPER</a></li>
+      <li><a href="/journey/">JOURNEY</a></li>
+      <li><a href="/books/">BOOKS</a></li>
+      <li><a href="/about/">ABOUT</a></li>
+      <li><a href="/contact/">CONTACT</a></li>
+    </ul>
+    <a href="/contact/" class="nav-cta">FREE CONSULT →</a>
+  </nav>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-inner">
+      <span class="ticker-item">NIFTY50 <span class="up">▲ 0.42%</span></span>
+      <span class="ticker-item">BANKNIFTY <span class="up">▲ 0.61%</span></span>
+      <span class="ticker-item">SENSEX <span class="up">▲ 0.38%</span></span>
+      <span class="ticker-item">FINNIFTY <span class="dn">▼ 0.15%</span></span>
+      <span class="ticker-item">MIDCAP100 <span class="up">▲ 0.72%</span></span>
+      <span class="ticker-item">USDINR <span class="up">▲ 0.08%</span></span>
+      <span class="ticker-item">GOLD <span class="up">▲ 0.55%</span></span>
+      <span class="ticker-item">CRUDE OIL <span class="dn">▼ 0.22%</span></span>
+      <span class="ticker-item">INDIA VIX <span class="dn">▼ 1.4%</span></span>
+      <span class="ticker-item">S&amp;P 500 <span class="up">▲ 0.31%</span></span>
+      <!-- duplicate for seamless loop -->
+      <span class="ticker-item">NIFTY50 <span class="up">▲ 0.42%</span></span>
+      <span class="ticker-item">BANKNIFTY <span class="up">▲ 0.61%</span></span>
+      <span class="ticker-item">SENSEX <span class="up">▲ 0.38%</span></span>
+      <span class="ticker-item">FINNIFTY <span class="dn">▼ 0.15%</span></span>
+      <span class="ticker-item">MIDCAP100 <span class="up">▲ 0.72%</span></span>
+      <span class="ticker-item">USDINR <span class="up">▲ 0.08%</span></span>
+      <span class="ticker-item">GOLD <span class="up">▲ 0.55%</span></span>
+      <span class="ticker-item">CRUDE OIL <span class="dn">▼ 0.22%</span></span>
+      <span class="ticker-item">INDIA VIX <span class="dn">▼ 1.4%</span></span>
+      <span class="ticker-item">S&amp;P 500 <span class="up">▲ 0.31%</span></span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">INDEPENDENT FINANCIAL MARKETS PROFESSIONAL · GURGAON, INDIA</div>
+      <h1 class="hero-h1">
+        Quant Research.<br>
+        Trading Tools.<br>
+        <span>Strategy Automation.</span>
+      </h1>
+      <p class="hero-sub">
+        A research-driven ecosystem for capital markets — built on 10+ years of professional
+        discipline, NISM-certified analysis, and systematic execution across equities &amp; derivatives.
+      </p>
+      <div class="hero-btns">
+        <a href="/tools/" class="btn btn-primary">EXPLORE TOOLS →</a>
+        <a href="/research/" class="btn btn-outline">VIEW RESEARCH</a>
+        <a href="/contact/" class="btn btn-ghost">FREE CONSULTATION</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hs-num">10+</div><div class="hs-label">YEARS IN MARKETS</div></div>
+        <div><div class="hs-num">1M+</div><div class="hs-label">ORDERS EXECUTED</div></div>
+        <div><div class="hs-num">100+</div><div class="hs-label">PYTHON PROJECTS</div></div>
+        <div><div class="hs-num">50+</div><div class="hs-label">PEOPLE HELPED</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" style="padding-top:40px; padding-bottom:40px;">
+    <div class="cert-strip">
+      <div class="cert-pill">NISM-XV RESEARCH ANALYST</div>
+      <div class="cert-pill">NISM-VIII EQUITY DERIVATIVES</div>
+      <div class="cert-pill">NSE · BSE ACTIVE TRADER</div>
+      <div class="cert-pill">4 BROKER PLATFORMS</div>
+      <div class="cert-pill">US PROFESSIONAL NETWORK</div>
+      <div class="cert-pill">FULL-TIME SINCE 2023</div>
+    </div>
+  </section>
+
+  <!-- STAT STRIP -->
+  <div class="stat-strip">
+    <div class="stat-block">
+      <div class="stat-num">₹1Cr+</div>
+      <div class="stat-label">PERSONAL TRADING P&amp;L (DOCUMENTED)</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-num">₹45–50L</div>
+      <div class="stat-label">ANNUAL INCOME (AUDITED)</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-num">20+</div>
+      <div class="stat-label">ALGO SYSTEMS BUILT</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-num">50+</div>
+      <div class="stat-label">PEOPLE GUIDED GLOBALLY</div>
+    </div>
+  </div>
+
+  <!-- WHAT I DO -->
+  <section class="section">
+    <div class="section-label">WHAT I DO</div>
+    <h2 class="section-title">Capital Markets. <span>End to End.</span></h2>
+    <p class="section-sub">
+      From raw market data to live execution — research, tools, strategy, and automation all in one place.
+      Built for the Indian market, with a global perspective.
+    </p>
+    <div class="grid-4">
+      <div class="what-card">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=70" alt="Research" />
+        <div class="what-card-body">
+          <div class="card-tag">RESEARCH</div>
+          <div class="card-title">Equity &amp; Derivatives Research</div>
+          <div class="card-desc">Fundamental and technical analysis of Indian equities. Sector rotation, earnings plays, and data-driven market insights.</div>
+          <a href="/research/" class="card-link">VIEW RESEARCH →</a>
+        </div>
+      </div>
+      <div class="what-card">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70" alt="Tools" />
+        <div class="what-card-body">
+          <div class="card-tag">TOOLS</div>
+          <div class="card-title">100+ Python Trading Systems</div>
+          <div class="card-desc">Backtesting engines, broker APIs, live dashboards, screeners — all built from scratch in Python.</div>
+          <a href="/tools/" class="card-link">OPEN TOOLS →</a>
+        </div>
+      </div>
+      <div class="what-card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=70" alt="Strategy" />
+        <div class="what-card-body">
+          <div class="card-tag">STRATEGY</div>
+          <div class="card-title">Strategy Automation</div>
+          <div class="card-desc">Custom algorithmic systems for F&amp;O, intraday MIS, and systematic strategies with live broker integration.</div>
+          <a href="/strategy/" class="card-link">EXPLORE STRATEGIES →</a>
+        </div>
+      </div>
+      <div class="what-card">
+        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=70" alt="Global" />
+        <div class="what-card-body">
+          <div class="card-tag">GLOBAL</div>
+          <div class="card-title">Global Market Perspective</div>
+          <div class="card-desc">Tracking US equities, forex, commodities &amp; macro trends — with professional connections across American markets from Honeywell &amp; Genesis Capital experience.</div>
+          <a href="/about/" class="card-link">ABOUT ME →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SNIPPET -->
+  <section class="section" style="background: var(--bg2);">
+    <div class="section-label">ABOUT</div>
+    <h2 class="section-title">The Professional <span>Behind the System.</span></h2>
+    <div class="about-2col">
+      <div>
+        <p class="about-para">
+          I am an <strong>Independent Capital Markets Professional</strong> based in Gurgaon,
+          with over <span class="hl">10 years of combined experience</span> in financial research,
+          order management, and systematic trading across Indian and global markets.
+        </p>
+        <p class="about-para">
+          My career began at <strong>Honeywell International</strong> managing US &amp; Canada operations —
+          where I built professional relationships with American colleagues and clients across industries.
+          Later, I worked as a <strong>Senior Research Associate</strong> for Genesis Capital (US-based),
+          using enterprise tools like <strong>SAP, Oracle, LexisNexis, and Salesforce</strong> for
+          large-scale financial data analysis and research workflows.
+        </p>
+        <p class="about-para">
+          Since <strong>2023, I operate full-time</strong> as an independent trader, quant developer,
+          and capital markets analyst — with a clear long-term mission:
+          <span class="hl">systematic wealth creation through disciplined, research-driven execution.</span>
+        </p>
+        <p class="about-para">
+          I have personally <strong>guided 50+ individuals</strong> — friends, family, and connections
+          across the globe — in their financial journeys, helping them understand markets,
+          manage risk, and build sustainable investment habits.
+        </p>
+        <div style="margin-top: 20px;">
+          <a href="/about/" class="btn btn-outline">READ FULL PROFILE →</a>
+        </div>
+      </div>
+      <div class="cert-row">
+        <div class="cert-item"><div class="cert-dot"></div><div class="cert-text"><strong>NISM-XV Research Analyst</strong> — Score: 74%</div></div>
+        <div class="cert-item"><div class="cert-dot"></div><div class="cert-text"><strong>NISM-VIII Equity Derivatives</strong> — Score: 80%</div></div>
+        <div class="cert-item"><div class="cert-dot"></div><div class="cert-text"><strong>Honeywell International</strong> — US &amp; Canada Ops</div></div>
+        <div class="cert-item"><div class="cert-dot"></div><div class="cert-text"><strong>Genesis Capital (US)</strong> — Research Associate</div></div>
+        <div class="cert-item"><div class="cert-dot"></div><div class="cert-text"><strong>SAP · Oracle · LexisNexis · Salesforce</strong></div></div>
+        <div class="cert-item"><div class="cert-dot"></div><div class="cert-text"><strong>Advance Excel &amp; Tally</strong> — Certified 2012</div></div>
+        <div class="cert-item"><div class="cert-dot"></div><div class="cert-text"><strong>Chess Champion</strong> — 3 Awards, 5 Certs (National)</div></div>
+        <div class="cert-item"><div class="cert-dot"></div><div class="cert-text"><strong>Annual Income ₹45–50L</strong> — Audited, Tax-verified</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONNECT BANNER -->
+  <section class="section">
+    <div class="connect-banner">
+      <div>
+        <div class="banner-tag">LET'S CONNECT</div>
+        <div class="banner-title">Free 30-Minute Market Consultation</div>
+        <div class="banner-sub">Portfolio review <span>•</span> Strategy guidance <span>•</span> Market orientation <span>•</span> System building advice</div>
+      </div>
+      <a href="/contact/" class="btn btn-primary" style="white-space:nowrap;">BOOK FREE SLOT →</a>
+    </div>
+  </section>
+
+  <!-- DISCLAIMER -->
+  <div class="disclaimer-bar">
+    <p>
+      <span class="warn">⚠ IMPORTANT DISCLAIMER:</span>
+      All research, tools, and analytical content on this website are by <strong>Nilesh Gupta</strong> and are strictly
+      for <strong>educational and informational purposes only.</strong> Nothing here constitutes financial advice,
+      investment recommendations, or trading signals. <strong>I am NOT SEBI Registered.</strong>
+      Past performance does not guarantee future results. Always consult a SEBI-registered investment advisor
+      before making any financial decision. <strong>Do your own research.</strong>
+    </p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-logo">NILESH GUPTA</div>
+    <nav class="footer-links">
+      <a href="/research/">Research</a>
+      <a href="/tools/">Tools</a>
+      <a href="/strategy/">Strategy</a>
+      <a href="/developer/">Developer</a>
+      <a href="/journey/">Journey</a>
+      <a href="/books/">Books</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <div class="footer-copy">© 2025 · Gurgaon, India</div>
+  </footer>
+
+  <script src="assets/js/global.js"></script>
+</body>
+</html>

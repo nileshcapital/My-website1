@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Nilesh Gupta</title>
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <style>
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .contact-box { background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; padding: 28px; }
+    .contact-box-title { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .contact-box-sub { font-size: 12px; color: var(--text-dim); line-height: 1.7; margin-bottom: 24px; }
+    .contact-link-row { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+    .contact-link-row:last-child { border-bottom: none; }
+    .cl-icon { width: 36px; height: 36px; background: var(--green-dim); border: 1px solid var(--green-bdr); border-radius: 4px; display: flex; align-items: center; justify-content: center; color: var(--green); font-size: 16px; flex-shrink: 0; }
+    .cl-label { font-size: 10px; color: var(--text-faint); letter-spacing: 0.1em; margin-bottom: 2px; }
+    .cl-val { font-size: 13px; color: var(--text); }
+    .cl-val a { color: var(--green); text-decoration: none; }
+    .cl-val a:hover { text-decoration: underline; }
+    .coming-soon-badge { background: var(--bg3); border: 1px solid var(--border); border-radius: 20px; font-size: 9px; color: var(--text-faint); padding: 3px 10px; letter-spacing: 0.1em; margin-left: 8px; }
+    @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="/" class="nav-logo">NILESH<span> GUPTA</span></a>
+    <ul class="nav-links">
+      <li><a href="/">HOME</a></li><li><a href="/research/">RESEARCH</a></li>
+      <li><a href="/tools/">TOOLS</a></li><li><a href="/strategy/">STRATEGY</a></li>
+      <li><a href="/developer/">DEVELOPER</a></li><li><a href="/journey/">JOURNEY</a></li>
+      <li><a href="/books/">BOOKS</a></li><li><a href="/about/">ABOUT</a></li>
+      <li><a href="/contact/" class="active">CONTACT</a></li>
+    </ul>
+    <a href="/contact/" class="nav-cta">FREE CONSULT →</a>
+  </nav>
+  <div class="page-header">
+    <div class="breadcrumb"><a href="/">HOME</a> → CONTACT</div>
+    <h1>Let's <span>Connect.</span></h1>
+    <p class="header-sub">Whether you want to discuss markets, explore a free consultation, or simply connect — I am always open to a conversation with fellow market enthusiasts and serious learners.</p>
+    <div class="header-deco">@</div>
+  </div>
+  <section class="section">
+    <div class="contact-grid">
+      <div class="contact-box">
+        <div class="card-tag">FREE CONSULTATION</div>
+        <div class="contact-box-title">Free 30-Minute Market Session</div>
+        <div class="contact-box-sub">
+          If you want to improve your financial understanding, review a portfolio, or discuss a trading or investment question —
+          I offer a free 30-minute consultation. No sales pitch. Just an honest conversation about markets and finance.
+          <br><br>
+          Suitable for anyone who wants clarity on their financial journey — whether you are just starting out or already investing.
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div style="font-size:12px; color:var(--text-dim);">What we can cover:</div>
+          <span class="tag">Portfolio review</span>
+          <span class="tag">Options strategy basics</span>
+          <span class="tag">Risk management setup</span>
+          <span class="tag">Algo trading orientation</span>
+          <span class="tag">Market reading &amp; analysis</span>
+          <span class="tag">Investment planning guidance</span>
+        </div>
+      </div>
+      <div class="contact-box">
+        <div class="card-tag">REACH ME ON</div>
+        <div class="contact-box-title">Direct Channels</div>
+        <div class="contact-box-sub">Fastest response on Telegram. LinkedIn for professional queries. Email for detailed discussions.</div>
+
+        <div class="contact-link-row">
+          <div class="cl-icon"><i class="ti ti-brand-telegram" aria-hidden="true"></i></div>
+          <div>
+            <div class="cl-label">TELEGRAM (FASTEST)</div>
+            <!-- EDIT: Replace with your actual Telegram username -->
+            <div class="cl-val"><a href="https://t.me/YourTelegramUsername" target="_blank">@YourTelegramUsername</a></div>
+          </div>
+        </div>
+
+        <div class="contact-link-row">
+          <div class="cl-icon"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></div>
+          <div>
+            <div class="cl-label">LINKEDIN</div>
+            <!-- EDIT: Replace with your actual LinkedIn URL -->
+            <div class="cl-val"><a href="https://linkedin.com/in/nileshgupta" target="_blank">linkedin.com/in/nileshgupta</a></div>
+          </div>
+        </div>
+
+        <div class="contact-link-row">
+          <div class="cl-icon"><i class="ti ti-mail" aria-hidden="true"></i></div>
+          <div>
+            <div class="cl-label">EMAIL</div>
+            <!-- EDIT: Replace with your actual email -->
+            <div class="cl-val"><a href="mailto:nilesh@youremail.com">nilesh@youremail.com</a></div>
+          </div>
+        </div>
+
+        <div class="contact-link-row">
+          <div class="cl-icon" style="opacity:0.4;"><i class="ti ti-brand-youtube" aria-hidden="true"></i></div>
+          <div>
+            <div class="cl-label">YOUTUBE <span class="coming-soon-badge">COMING SOON</span></div>
+            <div class="cl-val" style="color:var(--text-faint);">Channel launching soon</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 20px;">
+          <div style="font-size:12px; color:var(--text-dim); margin-bottom:6px;">Location</div>
+          <div style="font-size:13px; color:var(--text);">Gurgaon, Haryana, India</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg2);">
+    <div class="section-label">WHO I HELP</div>
+    <h2 class="section-title">I Have Guided <span>50+ People Globally.</span></h2>
+    <p class="section-sub">Friends, family, and professional connections across India and abroad — helping them understand markets, manage risk, and build a foundation for financial independence.</p>
+    <div class="grid-3">
+      <div class="card"><div class="card-tag">BEGINNERS</div><div class="card-title">Starting Your Market Journey</div><div class="card-desc">Never invested before? I help you understand the basics — what the stock market is, how to open a demat account, and how to think about risk before your first trade.</div></div>
+      <div class="card"><div class="card-tag">INVESTORS</div><div class="card-title">Improving Your Portfolio</div><div class="card-desc">Already investing but not sure if you are doing it right? I review your portfolio, discuss allocation, and suggest a framework for more disciplined long-term investing.</div></div>
+      <div class="card"><div class="card-tag">TRADERS</div><div class="card-title">Taking Trading Seriously</div><div class="card-desc">Want to move from casual trading to systematic execution? I help you build a real edge — with proper risk management, backtesting discipline, and consistent process.</div></div>
+    </div>
+  </section>
+
+  <div class="disclaimer-bar">
+    <p><span class="warn">⚠ IMPORTANT DISCLAIMER:</span> All consultations are for <strong>educational and informational purposes only.</strong> Nothing discussed constitutes financial advice, investment recommendations, or trading signals. <strong>I am NOT SEBI Registered.</strong> Always consult a SEBI-registered investment advisor before making financial decisions. <strong>Do your own research.</strong></p>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-logo">NILESH GUPTA</div>
+    <nav class="footer-links"><a href="/">Home</a><a href="/research/">Research</a><a href="/tools/">Tools</a><a href="/about/">About</a></nav>
+    <div class="footer-copy">© 2025 · Gurgaon, India</div>
+  </footer>
+  <script src="../assets/js/global.js"></script>
+</body>
+</html>
